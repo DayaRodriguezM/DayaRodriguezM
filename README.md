@@ -4,7 +4,7 @@
 
 Profesional con experiencia en análisis de datos, calidad de información y automatización de procesos, trabajando con grandes volúmenes de datos en entornos operativos y de Recursos Humanos.
 
-Actualmente desarrollo soluciones utilizando **SQL, Python, Power BI, Tableau y Excel**, combinando conocimiento de negocio con análisis para transformar datos en información útil para la toma de decisiones.
+Actualmente desarrollo soluciones de análisis de datos, People Analytics y Business Intelligence utilizando **SQL, Python, Power BI, Tableau y Excel**, integrando conocimiento de negocio y herramientas analíticas para optimizar procesos, identificar oportunidades de mejora y facilitar la toma de decisiones.
 
 ---
 
