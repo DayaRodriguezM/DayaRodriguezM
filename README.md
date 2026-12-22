@@ -45,6 +45,12 @@ Desarrollo integral de una solución de People Analytics, desde el diseño de un
 
 Automatización de validaciones y cálculos de remuneraciones sobre 6.604 registros. Se identificaron 272 casos para revisión o acción, reduciendo el tiempo de procesamiento de 70 a 2 minutos (**97,1 %**).
 
+### 💰 [Gestión y conciliación de anticipos](https://github.com/DayaRodriguezM/gestion-conciliacion-anticipos)
+
+**Excel · SAP · Power BI · Tableau**
+
+Proyecto aplicado a remuneraciones para conciliar solicitudes, validar registros SAP, detectar inconsistencias y fortalecer los controles de pago mediante indicadores.
+
 ### 🗄️ [Uber 2024 | Data Quality & Profitability](https://github.com/DayaRodriguezM/uber-2024-sql-data-quality-profitability)
 
 **SQL Server · Data Quality · Análisis de rentabilidad**
@@ -57,11 +63,7 @@ Auditoría de datos transaccionales, detección de 1.224 registros duplicados y 
 
 Análisis de rentabilidad, funnel de conversión, retención por cohortes y oportunidades de mejora comercial mediante indicadores y visualizaciones.
 
-### 💰 [Gestión y conciliación de anticipos](https://github.com/DayaRodriguezM/gestion-conciliacion-anticipos)
 
-**Excel · SAP · Power BI · Tableau**
-
-Proyecto aplicado a remuneraciones para conciliar solicitudes, validar registros SAP, detectar inconsistencias y fortalecer los controles de pago mediante indicadores.
 
 
 ---
