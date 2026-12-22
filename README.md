@@ -63,12 +63,6 @@ Análisis de rentabilidad, funnel de conversión, retención por cohortes y opor
 
 Proyecto aplicado a remuneraciones para conciliar solicitudes, validar registros SAP, detectar inconsistencias y fortalecer los controles de pago mediante indicadores.
 
-### 📈 [Dashboard de desempeño comercial](https://github.com/DayaRodriguezM/dashboard-desempeno-comercial-tableau)
-
-**Power BI · Tableau · Business Intelligence**
-
-Análisis de más de 58.000 transacciones para evaluar ingresos, márgenes y desempeño comercial por país y producto.
-
 
 ---
 
