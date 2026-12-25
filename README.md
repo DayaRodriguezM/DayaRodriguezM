@@ -45,6 +45,13 @@ Desarrollo integral de una solución de People Analytics, desde el diseño de un
 
 Automatización de validaciones y cálculos de remuneraciones sobre 6.604 registros. Se identificaron 272 casos para revisión o acción, reduciendo el tiempo de procesamiento de 70 a 2 minutos (**97,1 %**).
 
+
+### 📊 [People Analytics | Análisis de absentismo laboral](URL_DEL_REPOSITORIO)
+
+**SQL Server · Power BI · DAX · Data Quality · People Analytics**
+
+Análisis de 3.210 eventos de absentismo y más de 2,17 millones de horas programadas en una empresa ficticia durante el período 2024–2026. Identificación de patrones temporales, diferencias organizacionales y oportunidades de mejora en la planificación de ausencias para apoyar la toma de decisiones en Recursos Humanos y Operaciones.
+
 ### 💰 [Gestión y conciliación de anticipos](https://github.com/DayaRodriguezM/gestion-conciliacion-anticipos)
 
 **Excel · SAP · Power BI · Tableau**
