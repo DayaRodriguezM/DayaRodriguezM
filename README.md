@@ -56,12 +56,6 @@ Automatización de validaciones y cálculos de remuneraciones sobre 6.604 regist
 
 Proyecto aplicado a remuneraciones para conciliar solicitudes, validar registros SAP, detectar inconsistencias y fortalecer los controles de pago mediante indicadores.
 
-### 🗄️ [Uber 2024 | Data Quality & Profitability](https://github.com/DayaRodriguezM/uber-2024-sql-data-quality-profitability)
-
-**SQL Server · Data Quality · Análisis de rentabilidad**
-
-Auditoría de datos transaccionales, detección de 1.224 registros duplicados y análisis de rentabilidad y retorno de inversión en marketing (ROMI).
-
 ### 🚀 [RappiPlus | Rentabilidad y comportamiento de clientes](https://github.com/DayaRodriguezM/rappiplus-dashboard-rentabilidad-tableau)
 
 **Python · SQL · Tableau**
