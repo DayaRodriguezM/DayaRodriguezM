@@ -38,7 +38,7 @@ Actualmente desarrollo soluciones de análisis de datos, People Analytics y Busi
 
 Desarrollo integral de una solución de People Analytics, desde el diseño de una base de datos relacional con 18 tablas y 713.878 registros sintéticos hasta la construcción de un dashboard ejecutivo para analizar dotación, rotación y composición laboral durante el periodo 2024–2026.
 
-### 📊 [People Analytics | Análisis de absentismo laboral](URL_DEL_REPOSITORIO)
+### 📊 [People Analytics | Análisis de absentismo laboral]((https://github.com/DayaRodriguezM/People-Analytics-02-Absentismo-Laboral)
 
 **SQL Server · Power BI · DAX · Data Quality · People Analytics**
 
